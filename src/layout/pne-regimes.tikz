@@ -1,0 +1,24 @@
+% Exact regime classification, with schematic horizontal spacing.
+% Preamble: \usepackage{tikz}
+%           \usetikzlibrary{decorations.pathreplacing,arrows.meta}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+  % Braces carry the interval information; the caption handles endpoints.
+  \foreach \xa/\xb in {0.10/3.80,3.80/7.50,7.50/11.40}
+    \draw[decorate,decoration={brace,amplitude=3.5pt},
+          draw=black!70,line width=0.45pt]
+      (\xa,0.28)--(\xb,0.28);
+  \node at (1.95,0.75) {Two-actor PNE};
+  \node at (5.65,0.75) {No PNE};
+  \node at (9.45,0.75) {Three-actor PNE};
+  \draw[-{Stealth[length=1.5mm]},line width=0.45pt]
+    (0.10,0)--(11.68,0);
+  \foreach \xx in {0.10,3.80,7.50,11.40}
+    \draw[line width=0.45pt] (\xx,-0.07)--(\xx,0.07);
+  \node[anchor=north] at (0.10,-0.09) {$0$};
+  \node[anchor=north] at (3.80,-0.09)
+    {$\eta_{\mathrm{out}}\approx@LOW@$};
+  \node[anchor=north] at (7.50,-0.09)
+    {$\eta_{\mathrm{all}}\approx@HIGH@$};
+  \node[anchor=north] at (11.40,-0.09) {$1$};
+  \node[anchor=west,inner sep=0pt] at (11.76,0) {$\eta$};
+\end{tikzpicture}

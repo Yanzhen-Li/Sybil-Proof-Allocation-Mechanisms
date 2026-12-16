@@ -1,0 +1,4 @@
+alpha,kappa_limit,q_star,capacity
+1,1.0,0.0,unbounded
+2,0.41421356237309503,0.2928932188134525,3
+infinity,0.0,0.4093838908503587,2
